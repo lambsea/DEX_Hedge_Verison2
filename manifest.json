@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "HedgeMaster Pro - DEX Hedger",
+  "version": "1.0.0",
+  "description": "Automated hedging tool for Variational and Lighter DEXs",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.variational.io/*",
+    "https://*.lighter.xyz/*"
+  ],
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Open HedgeMaster"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.variational.io/*"],
+      "js": ["content_variational.js"]
+    },
+    {
+      "matches": ["https://*.lighter.xyz/*"],
+      "js": ["content_lighter.js"]
+    }
+  ]
+}

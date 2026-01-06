@@ -1,0 +1,5 @@
+{
+  "name": "HedgeMaster Pro",
+  "description": "A delta-neutral hedging terminal for simultaneous execution on Variational and Lighter DEXs with slippage protection and automated duration management.",
+  "requestFramePermissions": []
+}
